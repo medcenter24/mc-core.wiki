@@ -1,1 +1,1 @@
-[Go to content](https://github.com/medcenter24/mc-core/wiki/Content)
+[Go to Home page](https://github.com/medcenter24/mc-core/wiki/Home)
