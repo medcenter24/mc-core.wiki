@@ -1,1 +1,1 @@
-[Version 1.0](api_v1)
+[Version 1.0](https://github.com/medcenter24/mc-core/wiki/API-Version-1.0)
