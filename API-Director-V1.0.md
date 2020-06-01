@@ -1,4 +1,4 @@
 # Content
-1. Case
-1.1 History 
-1.2 Scenario
+1. [Case](case)
+   - [History](case_history)
+   - [Scenario](case_scenario)
