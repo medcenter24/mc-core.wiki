@@ -1,4 +1,4 @@
 # Content
 1. [Case](case)
-   - [History](case_history)
-   - [Scenario](case_scenario)
+   - [History](https://github.com/medcenter24/mc-core/wiki/Case-History)
+   - [Scenario](https://github.com/medcenter24/mc-core/wiki/Case-Scenario)
