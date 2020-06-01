@@ -1,4 +1,4 @@
 # Content
 1. Case
-> History
-> Scenario
+1.1 History 
+1.2 Scenario
