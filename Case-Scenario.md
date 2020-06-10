@@ -2,7 +2,7 @@ Scenario - it is predefined map of events that could be triggered in the case wo
 
 ## Examples
 
-## Doctors Case
+### Doctors Case
 
 
-## Hospitals Case
+### Hospitals Case
